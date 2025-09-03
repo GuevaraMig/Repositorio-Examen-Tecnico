@@ -1,0 +1,38 @@
+{
+	"info": {
+		"_postman_id": "575354a3-5afe-4bca-a78e-1adbfc40338d",
+		"name": "PRUEBAS LOCAL",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "6475354"
+	},
+	"item": [
+		{
+			"name": "mvc-producto",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"idProducto\":\"1\",\r\n    \"nombre\":\"producto1\",\r\n    \"fecRegistro\":\"20250903\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/producto",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"producto"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

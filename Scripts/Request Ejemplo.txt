@@ -1,0 +1,9 @@
+URL: http://localhost:8080/producto
+
+Request:
+
+{
+    "idProducto":"1",
+    "nombre":"producto1",
+    "fecRegistro":"20250903"
+}
